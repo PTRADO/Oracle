@@ -9,14 +9,14 @@
   "bonus_max": 10,
   "n_max": 49,
   "prix": 2.2,
-  "genere_le": "2026-12-31T12:50:06",
+  "genere_le": "2027-01-01T13:11:12",
   "n_tirages": 1537,
   "periode_debut": "2017-03-06",
   "periode_fin": "2026-12-30",
   "prochain_tirage": "2027-01-02",
   "prochain_jour": "samedi",
   "proba_jackpot": 19068840,
-  "jackpot": 2000000.0,
+  "jackpot": 14000000.0,
   "page_jeu": "https://www.fdj.fr/jeux-de-tirage/loto",
   "alertes": [
    {
